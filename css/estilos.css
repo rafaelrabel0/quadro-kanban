@@ -81,7 +81,7 @@ body {
     padding-bottom: 12px;
   }
 
-  /* Barra de scroll no mobile */
+  /* Barra de scroll no mobil */
   .quadro::-webkit-scrollbar { height: 6px; }
   .quadro::-webkit-scrollbar-track { background: #ddd; border-radius: 10px; }
   .quadro::-webkit-scrollbar-thumb { background: #aaa; border-radius: 10px; }
