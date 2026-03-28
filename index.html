@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quadro Kanban</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+<header class="cabecalho">
+  <h1>Quadro Kanban</h1>
+</header>
+
+<!-- Área para criar um novo card -->
+<section class="area-criacao">
+  <input
+    type="text"
+    id="input-card"
+    placeholder="Digite o título do card..."
+    maxlength="100"
+  />
+  <button id="btn-adicionar">+ Adicionar Card</button>
+</section>
+
+<!-- Quadro com as três colunas -->
+<main class="quadro">
+
+  <!-- Coluna: A Fazer -->
+  <div class="coluna">
+    <div class="coluna-titulo">
+      <span class="bolinha azul"></span>
+      A Fazer
+    </div>
+    <div class="lista-cards" id="lista-afazer"
+         ondragover="permitirSoltar(event)"
+         ondrop="soltarCard(event)"
+         ondragleave="removerDestaque(event)">
+    </div>
+  </div>
+
+  <!-- Coluna: Fazendo -->
+  <div class="coluna">
+    <div class="coluna-titulo">
+      <span class="bolinha amarela"></span>
+      Fazendo
+    </div>
+    <div class="lista-cards" id="lista-fazendo"
+         ondragover="permitirSoltar(event)"
+         ondrop="soltarCard(event)"
+         ondragleave="removerDestaque(event)">
+    </div>
+  </div>
+
+  <!-- Coluna: Concluído -->
+  <div class="coluna">
+    <div class="coluna-titulo">
+      <span class="bolinha verde"></span>
+      Concluído
+    </div>
+    <div class="lista-cards" id="lista-concluido"
+         ondragover="permitirSoltar(event)"
+         ondrop="soltarCard(event)"
+         ondragleave="removerDestaque(event)">
+    </div>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
